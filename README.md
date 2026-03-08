@@ -74,12 +74,12 @@ Optional enhancements such as:
 ---
 
 # 🏗️ Framework Architecture
-/Features        -> Gherkin feature files
-/Steps           -> Step definitions (BDD glue)
-/Pages           -> Page Object Model (POM)
-/Hooks           -> Test lifecycle hooks (DI, cleanup, screenshots)
-/Models          -> Test data models & factories
-/Utilities       -> WebDriver helpers, waits, retry logic, config
+/Features        -> Gherkin feature files  
+/Steps           -> Step definitions (BDD glue)  
+/Pages           -> Page Object Model (POM)  
+/Hooks           -> Test lifecycle hooks (DI, cleanup, screenshots)  
+/Models          -> Test data models & factories  
+/Utilities       -> WebDriver helpers, waits, retry logic, config  
 
 
 ---
